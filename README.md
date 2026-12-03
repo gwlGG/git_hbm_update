@@ -22,3 +22,20 @@ mld_ext_guo：ArNEK8SK5l
 
 PPD: min 4nCK; RREFD：16ns+3nCK； RFCpb: original RFCpb+8ns+3nCK； REFPBPDE: 16+3nCK； refPB->SRE: max original RFCpb+8ns+3nCK
 
+PTE内部
+1. 3种模式 纯软 半硬（纯硬 还没做）
+2. 所有单个命令翻译正确
+3. core timing AC timing要求（有哪些，是否符合预期，调整范围）
+4. 所有算法都能实现（march C 命令序列都能）
+5. 取反，重映射
+6. 状态机跳转路径覆盖
+
+MBIST_CTRL
+1. PC复制
+2. 错误丢弃
+3. MUX
+
+CIB基本读写/告警上报
+
+MBIST_GEN对着文档测（包含STAT）
+激励条件/期望/pass条件
